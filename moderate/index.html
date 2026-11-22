@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; form-action https://kimwljlrudiubgaqapnf.supabase.co; base-uri 'none'">
+  <title>Prayer Board moderation | MassDomus</title>
+  <style>
+    :root { color-scheme: light; font: 1.125rem/1.6 system-ui, sans-serif; color: #17243c; background: #faf7ee; }
+    body { margin: 0; padding: 2rem 1rem; }
+    main { max-width: 34rem; margin: 3rem auto; padding: 2rem; background: white; border-top: .35rem solid #a47b24; border-radius: .5rem; }
+    h1 { font-size: 1.75rem; line-height: 1.2; }
+    .brand { font-weight: 700; letter-spacing: .05em; }
+    button { font: inherit; font-weight: 600; color: white; background: #17243c; padding: .7rem 1.5rem; border: 0; border-radius: .3rem; cursor: pointer; }
+    button:focus-visible { outline: .2rem solid #a47b24; outline-offset: .25rem; }
+  </style>
+  <script src="moderate.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="brand">MassDomus</p>
+    <h1>Prayer Board moderation</h1>
+    <p id="status" role="status">Checking moderation link…</p>
+    <form id="confirmation" method="POST" action="https://kimwljlrudiubgaqapnf.supabase.co/functions/v1/prayer-moderation" enctype="application/x-www-form-urlencoded" hidden>
+      <h2 id="action"></h2>
+      <p id="instructions">Press Confirm to apply this decision. Nothing happens until you confirm. The server will check that this link is valid and has not already been used.</p>
+      <input id="token" type="hidden" name="token">
+      <button type="submit" aria-describedby="action instructions">Confirm</button>
+    </form>
+    <noscript>JavaScript is required to open this moderation link. No action was taken.</noscript>
+  </main>
+</body>
+</html>

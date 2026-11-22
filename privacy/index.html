@@ -47,7 +47,7 @@
 </header>
 <main class="wrap">
 
-  <p><strong>Effective date:</strong> November 18, 2026</p>
+  <p><strong>Effective date:</strong> November 22, 2026</p>
 
   <p>This Privacy Policy explains what information the MassDomus mobile app ("MassDomus",
   "we", "us", "our") collects, why, where it is stored, and the choices you have. MassDomus is a
@@ -98,6 +98,23 @@
   in the directory. When an approved correction is shown to other users, your account identifier,
   name, and email are not shown with it.</p>
 
+  <h3>Prayer Board (MassDomus Pro only)</h3>
+  <p>The Prayer Board requires a signed-in account with MassDomus Pro access verified by our server.
+  When you post a prayer request, we store the post text, its category, and the time it was posted on
+  our servers (hosted on <strong>Supabase</strong>) and link it to your account. Other members see
+  the post without your name, email, or account identifier, but posts are not anonymous to MassDomus.
+  Please do not post identifying or sensitive information about yourself or others.</p>
+  <p>We also store, with account identifiers, your "I prayed" reactions, the reports you make and the
+  reason you choose, posts you hide, and members you block. Reporting or blocking does not reveal the
+  poster's identity to you, and blocking filters that member's posts from your feed. To prevent abuse,
+  posting and safety actions are rate-limited using activity records linked to your account.</p>
+  <p>When a post is reported, the post text and the selected reason are emailed to the MassDomus team
+  for review through our email provider, <strong>Resend</strong>, with private moderation links that
+  expire. Reports are reviewed by the MassDomus team. A post reported by multiple different members is
+  hidden automatically until it is reviewed. You can delete your own posts and undo blocks at any time,
+  even without Pro. For safety concerns, contact
+  <a href="mailto:apps@b2mobilemedia.com">apps@b2mobilemedia.com</a>.</p>
+
   <h3>Subscriptions and purchases</h3>
   <p>MassDomus Pro is a <strong>$20.00/month auto-renewing subscription</strong> sold through
   <strong>Apple In-App Purchase</strong>. Apple processes your payment; we never receive or store
@@ -106,9 +123,11 @@
   <strong>not</strong> send your email address or name to RevenueCat.</p>
 
   <h3>Information stored only on your device</h3>
-  <p>Some content never leaves your device: your saved favorites, display preferences, prayer
-  intentions, rosary progress, and any community/prayer-board notes you create. These are stored
-  locally in the app and are not uploaded to our servers.</p>
+  <p>Some content never leaves your device: your saved favorites, display preferences, personal prayer
+  intentions, and rosary progress. These are stored locally in the app and are not uploaded to our
+  servers. Prayer-board notes saved on the device by earlier test versions are not uploaded to the
+  shared Prayer Board. Posts you make on the shared Prayer Board are stored on our servers as
+  described above.</p>
 
   <h2>2. What we do NOT collect</h2>
   <ul>
@@ -131,6 +150,8 @@
     <li>To process and restore your subscription (account identifier via RevenueCat and Apple).</li>
     <li>To review Mass-time corrections you send and, if approved, show the updated times in the
       directory (Pro only).</li>
+    <li>To run the Prayer Board, filter blocked members, limit abuse, and review reported posts (Pro
+      only for posting and reading).</li>
     <li>To operate, maintain, and secure the app.</li>
   </ul>
   <p>We do not sell your personal information, and we do not use it for cross-app or cross-site
@@ -147,7 +168,9 @@
   <ul>
     <li><strong>Apple</strong> — Sign in with Apple and App Store In-App Purchase billing.</li>
     <li><strong>Supabase</strong> — account authentication and database hosting, the parish
-      directory service, and storage of Mass-time corrections you send.</li>
+      directory service, and storage of Mass-time corrections and Prayer Board data.</li>
+    <li><strong>Resend</strong> — delivers report emails to the MassDomus team (the reported post's
+      text and the selected reason).</li>
     <li><strong>RevenueCat</strong> — subscription management (receives your account identifier only).</li>
   </ul>
   <p>We share this information only so these providers can perform their services for us. We only
@@ -160,6 +183,13 @@
   you send are kept while your account is active. When you delete your account, we remove your account and associated server-side data
   (see "Your choices and account deletion"). On-device data is removed when you delete the app or
   clear its data.</p>
+  <p>Prayer Board posts are kept until you delete them or delete your account; a post hidden after
+  review stays stored but is not shown to other members. Deleting a post also removes the reports and
+  reactions attached to it. Reports are kept with the post after review. Your reactions and hidden
+  posts are kept until the post or your account is deleted, and blocks are kept until you undo them
+  or delete your account. Activity records used for rate limits are cleared after 24 hours, the next
+  time you post, react, report, hide, or block. Report emails
+  already delivered to the MassDomus team are not recalled when database records are deleted.</p>
   <p>When you delete your account, it is removed immediately from our live systems. Copies may
   remain for a limited time in routine backups kept by our hosting provider, Supabase; those backups
   expire on the provider's regular schedule.</p>
@@ -172,7 +202,8 @@
     <li><strong>Delete your account:</strong> if you are signed in (for example, as a MassDomus Pro
       subscriber), open the app's <strong>Settings</strong>, tap <strong>Delete Account</strong>, and
       confirm <strong>Permanently Delete Account</strong>. Your account and the data linked to it on
-      our servers, including any Mass-time corrections you sent, are deleted immediately, and you are
+      our servers, including any Mass-time corrections you sent and your Prayer Board posts,
+      reactions, reports, hidden posts, blocks, and activity records, are deleted immediately, and you are
       signed out. The app tells you when deletion is
       confirmed. If deletion cannot be confirmed, or you can no longer access the app, email us at
       <a href="mailto:apps@b2mobilemedia.com">apps@b2mobilemedia.com</a> from the address on your
